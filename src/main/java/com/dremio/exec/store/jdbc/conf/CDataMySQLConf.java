@@ -19,9 +19,9 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.google.common.annotations.VisibleForTesting;
 import io.protostuff.Tag;
 
-@SourceType(value = "MySQLARP", label = "MySQL",uiConfig = "mysql-layout.json")
-public class MySQLConf extends AbstractArpConf<MySQLConf> {
-  private static final String ARP_FILENAME = "arp/implementation/mysql-arp.yaml";
+@SourceType(value = "MySQLARP", label = "CData MySQL",uiConfig = "CDatamysql-layout.json")
+public class CDataMySQLConf extends AbstractArpConf<CDataMySQLConf> {
+  private static final String ARP_FILENAME = "arp/implementation/CDatamysql-arp.yaml";
   private static final ArpDialect ARP_DIALECT =
       AbstractArpConf.loadArpFile(ARP_FILENAME, (ArpDialect::new));
   private static final String DRIVER = "cdata.jdbc.mysql.MySQLDriver";

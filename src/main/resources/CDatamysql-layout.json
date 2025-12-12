@@ -10,7 +10,7 @@
         "isGeneral": true,
         "sections": [
           {
-            "name": "MySQL Source",
+            "name": "CData MySQL Source",
             "layout": "row",
             "elements": [
                 {
